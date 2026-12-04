@@ -2,6 +2,9 @@
 
 基于 **Next.js (React + TypeScript + Tailwind CSS)** 与 **Python FastAPI + SQLite** 实现的「创作与游玩一体化」全栈架构原型。
 
+* **线上体验地址（Vercel）**：`https://agentic-work-editor.vercel.app`
+* **后端 API（Render）**：`https://agentic-work-editor-api.onrender.com`（Swagger：`/docs`，Free 实例冷启动约 30–50s）
+
 > **说明**：本仓库为技术评估实作 Demo（All rights reserved — assessment deliverable）。
 
 ---
